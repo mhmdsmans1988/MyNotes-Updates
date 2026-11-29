@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "available": false,
+  "available": true,
   "packageName": "com.example.mynotes",
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": null,
-  "sha256": null,
-  "releaseNotes": "No public, permanently signed release has been published yet."
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/mhmdsmans1988/MyNotes-Updates/releases/download/v1.0.3/app-release.apk",
+  "sha256": "47f97c3b5c50d445bb92f3c15d176f91b6d4dd90f5ace6623edd902b6d121525",
+  "releaseNotes": "Compact resizable home-screen widget and checklist accessibility improvements."
 }
