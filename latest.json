@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "available": true,
   "packageName": "com.example.mynotes",
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/mhmdsmans1988/MyNotes-Updates/releases/download/v1.0.4/app-release.apk",
-  "sha256": "4e282242971f832807d2b883e0b9c8a721f379ed2d1869fc23c6e0bb6e4b8d39",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://github.com/mhmdsmans1988/MyNotes-Updates/releases/download/v1.0.5/app-release.apk",
+  "sha256": "6a408ed8cbe775e5264b876d91b4eb39c5f94e9b99425a95fa9d43dd35815e98",
   "releaseNotes": "Compact one-row widget with individual note selection for each widget."
 }
